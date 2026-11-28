@@ -12,6 +12,7 @@ doit() {
     local PACKAGES=(
         bash-completion
         bc
+        biber  # for BibLaTex
         build-essential
         c3270  # console 3270 emulator
         cmake
@@ -53,6 +54,10 @@ doit() {
         rsync
         shellcheck
         sqlite3
+        texlive
+        texlive-bibtex-extra
+        texlive-latex-extra
+        texlive-luatex
         tk-dev  # Tcl/Tk headers (Python tkinter)
         tmux
         traceroute
