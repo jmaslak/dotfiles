@@ -24,3 +24,6 @@
 [submodule "src/.vim/bundle/python-mode"]
 	path = src/.vim/bundle/python-mode
 	url = https://github.com/python-mode/python-mode
+[submodule "src/.vim/bundle/vim-puppet"]
+	path = src/.vim/bundle/vim-puppet
+	url = https://github.com/rodjek/vim-puppet.git
